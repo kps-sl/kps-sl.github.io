@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Divpreet Weds Shannon</title>
+<meta name="description" content="You are invited. Sunday, 7th March, 2027. Tap to open.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Divpreet Weds Shannon">
+<meta property="og:description" content="You are invited. Sunday, 7th March, 2027. Tap to open.">
+<meta property="og:url" content="https://kps-sl.github.io/divpreet-weds-shannon/">
+<meta property="og:image" content="https://kps-sl.github.io/divpreet-weds-shannon/assets/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="An interactive animated wedding invitation with music: one flight through a 3D paper world. A wax-sealed envelope opens into a tunnel of roses, petals gather into the names, doors open on a photo, haldi powder bursts, day turns to night for Jaggo, and a Sunday road leads to a paper gurudwara. Guests tap, throw petals and haldi, look around, then find a countdown, maps, calendar links and a WhatsApp RSVP. Also called a wedding e-invite.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="load"><img src="assets/emblem.webp" alt="Shubh Anand Karaj"><p>Preparing your invitation</p><i><b></b></i></div>
+<main>
+  <h1 class="sr">Divpreet Singh weds Shannon Kaur</h1>
+  <div class="sr" id="words">
+    <p>Ik Onkar Satgur Prasad. Satgur Nanak aap sahai, karaj sagal savare. Meet sajan hoye ikathe, mangal shabad uchare.</p>
+    <p>With the blessing of grandparents Late Sdn. Parkash Kaur and Late Sdr. Darshan Singh Lamba, Sdn. Baljinder Kaur and Sdr. Amarjit Singh Lamba request your gracious presence and blessing on the auspicious occasion of the wedding ceremony of their lovely son Divpreet Singh Lamba with Shannon, daughter of Mrs. Maria F De Sousa and Mr. Francis D Butt, as per programme.</p>
+    <h2>Haldi, Mehendi and Jaggo: Saturday, 6th March, 2027</h2>
+    <p>Mehendi 11:00 AM. Lunch 1:00 PM. Haldi 3:00 PM. Light Music 5:00 PM. Jaggo 7:30 PM. Dinner 8:30 PM. Venue: Gulati Bhawan, Plot No. 1, Sector 33A, Chandigarh 160020. Phone 0172-2624936.</p>
+    <h2>Wedding ceremony: Sunday, 7th March, 2027</h2>
+    <p>Sehra Bandi 8:00 AM at Gulati Bhawan. Departure of Barat 10:00 AM. Anand Karaj 11:00 AM. Venue: Gurudwara Sahib Bagh Shaheedan, Sector 44A, Chandigarh (Burail).</p>
+  </div>
+  <button id="open" aria-label="Break the seal and open the invitation"><span>Tap the seal to open</span></button>
+  <p id="hint" aria-live="polite"></p>
+  <nav id="prog" aria-label="Parts of the invitation"></nav>
+  <div id="ctl"><button id="mute" aria-label="Turn music off"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="M16 9.5l5 5m0-5l-5 5"/></svg></button><button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path class="on" d="M9 6v12M15 6v12"/><path class="off" d="M8 5.5v13l10-6.5z"/></svg></button></div>
+  <section id="end" aria-label="Reply and details" inert>
+    <div id="count" role="timer" aria-label="Time until the Anand Karaj"></div>
+    <div class="btns">
+      <a class="go" id="rsvp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.4 20.6l1.3-4.2a8.6 8.6 0 1 1 3.2 3z"/><path d="M8.7 8.2c-.3 3.6 3.4 7.3 7 7.1l1-1.8-2.4-1.3-1.1 1c-1-.4-2-1.4-2.4-2.4l1-1.1-1.2-2.4z"/></svg>RSVP on WhatsApp</a>
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gulati+Bhawan+Sector+33A+Chandigarh+160020">Map: Gulati Bhawan</a>
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gurudwara+Sahib+Bagh+Shaheedan+Sector+44A+Chandigarh">Map: Gurudwara Sahib</a>
+      <a target="_blank" rel="noopener" id="cal6">Add 6 March to calendar</a>
+      <a target="_blank" rel="noopener" id="cal7">Add 7 March to calendar</a>
+    </div>
+    <div id="from" role="img" aria-label="A cordial invitation from Sdn. Baljinder Kaur and Sdr. Amarjit Singh, 40D, Roseate Homes, Gazipur Road, Zirakpur 140603, Punjab. Phone 9268562080, 8800358570. RSVP: Dadke and Nanke. With best compliments from all relatives and friends."></div>
+    <button id="again">Watch again</button>
+  </section>
+</main>
+<div id="veil"></div>
+<script src="lettering.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
