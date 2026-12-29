@@ -70,5 +70,5 @@ function frame(now) {
 }
 const bar = $('#load b'); let pct = 8; const creep = setInterval(() => bar.style.width = (pct += (92 - pct) * .12) + '%', 160);
 try { world = await build(c, false); fit(); addEventListener('resize', fit); world.draw(0, 0); clearInterval(creep); bar.style.width = '100%'; $('#load').classList.add('done'); requestAnimationFrame(frame); }
-catch (err) { console.error(err); clearInterval(creep); root.classList.add('plain'); end.inert = false; setInterval(count, 1000); count(); }
+catch (err) { console.error(err); clearInterval(creep); root.classList.add('plain'); end.inert = false; { const v = document.createElement('video'); Object.assign(v, {controls: true, playsInline: true, poster: 'assets/poster.jpg', preload: 'none', src: 'assets/invite.mp4'}); v.setAttribute('aria-label', 'Video of the invitation'); $('main').prepend(v); $('#again').textContent = 'Play the video'; $('#again').onclick = () => { scrollTo(0, 0); v.play(); }; } setInterval(count, 1000); count(); }
 window.__inv = {get T() { return T; }, set T(v) { T = v; }, open, jump, play, get playing() { return playing; }, get music() { return !!A.src; }, get q() { return q; }};
