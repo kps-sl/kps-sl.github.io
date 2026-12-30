@@ -4,7 +4,6 @@ const secs = $$('.s'), bgs = secs.map(s => $(`.bg[data-for=${s.id}]`)), clamp = 
 $$('.col').forEach(c => [...c.children].forEach((e, i) => e.style.setProperty('--i', i)));
 
 /* ---- links ---- */
-const WA = '919268562080';
 const MAP = {gulati: 'Gulati Bhawan, Plot No. 1, Sector 33A, Chandigarh 160020', gurdwara: 'Gurudwara Sahib Bagh Shaheedan, Sector 44A, Chandigarh'};
 const cal = (t, a, b, where, d) => 'https://calendar.google.com/calendar/render?action=TEMPLATE&' + new URLSearchParams({text: t, dates: a + '/' + b, ctz: 'Asia/Kolkata', location: where, details: d});
 const N = 'Divpreet weds Shannon', CAL = {
@@ -76,14 +75,6 @@ function roll() { const gap = want01 - at01; at01 += Math.abs(gap) < .0006 ? gap
 const settle = () => { if (want01 > .86) drive(1); }; dr.addEventListener('input', () => { wed.classList.add('used'); drive(dr.value / 1000); }); dr.addEventListener('change', settle);
 let gx = null, g0 = 0; const ride = $('#ride'); ride.addEventListener('pointerdown', e => { if (wed.classList.contains('arrived')) return; gx = e.clientX; g0 = want01; ride.setPointerCapture(e.pointerId); wed.classList.add('used'); }); ride.addEventListener('pointermove', e => { if (gx !== null) drive(g0 + (e.clientX - gx) / (W * .72)); }); ['pointerup', 'pointercancel'].forEach(k => ride.addEventListener(k, () => { gx = null; settle(); }));
 
-/* ---- RSVP ---- */
-let n = 2; $$('#step button').forEach(b => b.onclick = () => { n = clamp(n + +b.dataset.n, 1, 20); $('#n').textContent = n; }); const yes = () => $('#form').yes.value === '1'; $$('.yn input').forEach(r => r.onchange = () => $('#step').classList.toggle('off', !yes()));
-// a plain link that always carries the latest answer
-const send = $('#send'), link = () => { const who = $('#who').value.trim() || 'a guest', msg = yes() ? `Hello! This is ${who}. We'd love to join Divpreet and Shannon's wedding celebrations on 6 and 7 March 2027. Number of guests: ${n}.` : `Hello! This is ${who}. Thank you for the invitation to Divpreet and Shannon's wedding. Sadly I can't make it, but I'm sending all my love and best wishes.`; send.href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`; };
-$('#form').addEventListener('input', link); $('#step').addEventListener('click', link); link();
-send.addEventListener('click', e => { if (!$('#who').value.trim()) { e.preventDefault(); $('#note').textContent = 'Please add your name first.'; $('#who').focus(); } else $('#note').textContent = 'WhatsApp is opening. Press send there to finish.'; });
-$('#form').onsubmit = e => { e.preventDefault(); $('#who').blur(); };
-
 /* ---- the air: petals, marigolds, fireflies and fireworks ---- */
 const cv = $('#air'), fv = $('#fore'), bk2 = cv.getContext('2d'), fr = fv.getContext('2d'); let g = bk2, busy = false; let W = 1, HH = 1, D = 1, P = [], F = [], last = 0; const R = Math.random;
 function size() { const r = stage.getBoundingClientRect(); W = r.width; HH = H = r.height; D = Math.min(2, devicePixelRatio || 1); [cv, fv].forEach(c => { c.width = W * D; c.height = HH * D; }); sc.style.scrollBehavior = 'auto'; sc.scrollTop = cur * H; paint(); if (!photo.classList.contains('seen')) coat(); drive(want01, true); }
@@ -91,7 +82,7 @@ const sprite = (s, f) => { const c = document.createElement('canvas'); c.width =
 const petal = ['#f6c6c0', '#eaa3a3', '#fbe6da', '#f3b7a6'].map(c => sprite(64, (x, r) => { const f = x.createLinearGradient(0, r, 0, -r); f.addColorStop(0, '#c97c80'); f.addColorStop(.5, c); f.addColorStop(1, '#fff3ec'); x.fillStyle = f; x.beginPath(); x.moveTo(0, r * .92); x.bezierCurveTo(-r * 1.05, r * .3, -r * .9, -r * .95, -r * .08, -r * .72); x.bezierCurveTo(r * .9, -r * 1.02, r * 1.05, r * .3, 0, r * .92); x.fill(); }));
 const mari = ['#f7a823', '#ffc93c', '#ef7f1a'].map(c => sprite(96, (x, r) => { for (let k = 0; k < 5; k++) { const m = 15 - k * 2, q = r * (.72 - k * .165); for (let i = 0; i < m; i++) { const a = i / m * 6.283 + k * .7; x.save(); x.translate(Math.cos(a) * q, Math.sin(a) * q); x.rotate(a); const f = x.createLinearGradient(-r * .2, 0, r * .26, 0); f.addColorStop(0, '#c96a0c'); f.addColorStop(.55, c); f.addColorStop(1, '#ffdf70'); x.fillStyle = f; x.beginPath(); x.ellipse(0, 0, r * .25, r * .17, 0, 0, 7); x.fill(); x.restore(); } } }));
 const puff = sprite(128, (x, r) => { const f = x.createRadialGradient(0, 0, 0, 0, 0, r); f.addColorStop(0, 'rgba(255,196,40,.34)'); f.addColorStop(1, 'rgba(255,190,30,0)'); x.fillStyle = f; x.fillRect(-r, -r, 2 * r, 2 * r); }), glow = sprite(64, (x, r) => { const f = x.createRadialGradient(0, 0, 0, 0, 0, r); f.addColorStop(0, '#fff6d8'); f.addColorStop(.18, 'rgba(255,205,110,.9)'); f.addColorStop(1, 'rgba(255,170,70,0)'); x.fillStyle = f; x.fillRect(-r, -r, 2 * r, 2 * r); });
-const MOOD = ['petal', 'petal', 'mari', 'mari', 'fly', 'petal', 'petal', 'fly'], flake = sprite(16, (x, r) => { x.fillStyle = '#e9c069'; x.fillRect(-r * .8, -r * .5, r * 1.6, r); x.fillStyle = '#fff0c0'; x.fillRect(-r * .8, -r * .5, r * .7, r * .5); });
+const MOOD = ['petal', 'petal', 'mari', 'mari', 'fly', 'petal', 'fly'], flake = sprite(16, (x, r) => { x.fillStyle = '#e9c069'; x.fillRect(-r * .8, -r * .5, r * 1.6, r); x.fillStyle = '#fff0c0'; x.fillRect(-r * .8, -r * .5, r * .7, r * .5); });
 function drift(k) { return k === 'fly' ? {k, x: R() * W, y: HH * (.2 + R() * .75), vx: (R() - .5) * 9, vy: -5 - R() * 8, s: 6 + R() * 9, t: 0, l: 4 + R() * 4, p: R() * 6} : {k, i: R() * 9 | 0, x: R() * W * 1.1, y: -20, vx: -8 + R() * 14, vy: 26 + R() * 26, s: k === 'mari' ? 7 + R() * 6 : 8 + R() * 9, r: R() * 6, vr: (R() - .5) * 2, t: 0, l: 40, p: R() * 6}; }
 function burst(x, y, c, k, f = 1) { if (calm) c = Math.min(c, 8); for (let i = 0; i < c; i++) { const a = R() * 6.283, v = (60 + R() * 240) * f; P.push(k === 'puff' ? {k, x, y, vx: Math.cos(a) * v * .5, vy: Math.sin(a) * v * .4 - 20, s: 50 + R() * 90, t: 0, l: 1.6 + R(), d: 1} : {k, i: R() * 9 | 0, x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 130 * f, s: (k === 'mari' ? 9 : 9) + R() * 9, r: R() * 6, vr: (R() - .5) * 9, t: 0, l: 3 + R() * 1.4, d: 1, p: R() * 6}); } }
 const HUE = [[255, 214, 140], [255, 150, 170], [255, 240, 215], [210, 160, 255], [255, 180, 90]];

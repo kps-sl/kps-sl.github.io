@@ -19,7 +19,7 @@
 <link rel="preload" as="image" href="assets/env-front.webp?v=5">
 <link rel="preload" as="image" href="assets/flap-out.webp">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="room" aria-hidden="true"></div>
@@ -32,7 +32,6 @@
     <div class="bg" data-for="haldi" style="background-image:url(assets/haldi.webp)"><i class="veil haldi-veil"></i></div>
     <div class="bg" data-for="jaggo" style="background-image:url(assets/jaggo.webp)"><i class="veil jaggo-veil"></i></div>
     <div class="bg" data-for="wedding" style="background-image:url(assets/gurdwara.webp)"><i class="veil wed-veil"></i></div>
-    <div class="bg paper two" data-for="rsvp"></div>
     <div class="bg" data-for="finale" style="background-image:url(assets/night.webp?v=5)"><i class="veil night-veil"></i></div>
   </div>
   <canvas id="air" aria-hidden="true"></canvas><canvas id="fore" aria-hidden="true"></canvas>
@@ -115,26 +114,6 @@
       <div class="count" id="count" role="timer" aria-label="Time until the wedding"></div>
     </section>
 
-    <section id="rsvp" class="s" aria-label="RSVP">
-      <i class="band t"></i>
-      <div class="env" id="env">
-        <img class="back" src="assets/env-open.webp" alt="">
-        <form class="card" id="form" autocomplete="on">
-          <h2>Will you join us?</h2>
-          <label for="who">Your name</label>
-          <input id="who" name="name" autocomplete="name" maxlength="60" required>
-          <div class="yn" role="radiogroup" aria-label="Your answer">
-            <label><input type="radio" name="yes" value="1" checked><span>Yes, happily</span></label>
-            <label><input type="radio" name="yes" value="0"><span>Sorry, I can't</span></label>
-          </div>
-          <div class="step" id="step"><span>Guests</span><button type="button" data-n="-1" aria-label="One fewer">&minus;</button><output id="n">2</output><button type="button" data-n="1" aria-label="One more">+</button></div>
-          <a class="btn send" id="send" target="_blank" rel="noopener">Reply on WhatsApp</a>
-          <p class="note" id="note" aria-live="polite">Opens WhatsApp with your reply written for you.</p>
-        </form>
-        <img class="front" src="assets/env-front.webp?v=5" alt="">
-      </div>
-    </section>
-
     <section id="finale" class="s dark" aria-label="Closing">
       <div class="col fin">
         <img class="gold-names" src="assets/names.webp" alt="Divpreet weds Shannon">
@@ -145,7 +124,7 @@
     </section>
   </main>
 
-  <nav class="menu" id="menu" hidden aria-label="Sections"><a href="#blessing">Blessing</a><a href="#families">Invitation</a><a href="#photo">The two of us</a><a href="#haldi">Haldi &amp; Mehendi</a><a href="#jaggo">Jaggo</a><a href="#wedding">The Wedding</a><a href="#rsvp">RSVP</a></nav>
+  <nav class="menu" id="menu" hidden aria-label="Sections"><a href="#blessing">Blessing</a><a href="#families">Invitation</a><a href="#photo">The two of us</a><a href="#haldi">Haldi &amp; Mehendi</a><a href="#jaggo">Jaggo</a><a href="#wedding">The Wedding</a></nav>
   <button class="round" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
   <button class="round" id="snd" aria-label="Turn music off" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6l9-2v11.5"/><circle cx="6.8" cy="17.5" r="2.3"/><circle cx="15.8" cy="15.5" r="2.3"/><path class="x" d="M4 4l16 16"/></svg></button>
   <button class="down" id="down" aria-label="Next section"><span id="dn">Swipe up</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M2 2l10 8L22 2"/></svg></button>
@@ -156,7 +135,7 @@
       <p class="inv">You are invited</p>
       <div class="mail">
         <img class="mb" src="assets/env-back.webp" alt="">
-        <div class="pocket"><div class="letter"><img src="assets/names.webp" alt="Divpreet weds Shannon"><p>Sunday, 7 March 2027</p></div></div>
+        <div class="pocket"><div class="letter"><img src="assets/names-singh.webp" alt="Divpreet Singh weds Shannon"><p>Sunday, 7 March 2027</p></div></div>
         <img class="mf" src="assets/env-front.webp?v=5" alt="">
         <div class="flap"><img class="fo" src="assets/flap-out.webp" alt=""><img class="fi" src="assets/flap-in.webp" alt=""></div>
         <button id="seal" aria-label="Open the invitation"><img src="assets/seal-l.webp" alt=""><img src="assets/seal-r.webp" alt=""><i class="hand tap" aria-hidden="true"><svg><use href="#h"/></svg></i></button>
@@ -165,6 +144,6 @@
     </div>
   </div>
 </div>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
