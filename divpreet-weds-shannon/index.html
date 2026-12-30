@@ -10,28 +10,30 @@
 <meta property="og:title" content="Divpreet weds Shannon">
 <meta property="og:description" content="You are invited. Sunday, 7 March 2027. Tap to open.">
 <meta property="og:url" content="https://kps-sl.github.io/divpreet-weds-shannon/">
-<meta property="og:image" content="https://kps-sl.github.io/divpreet-weds-shannon/assets/preview-silk.jpg">
+<meta property="og:image" content="https://kps-sl.github.io/divpreet-weds-shannon/assets/preview-phulkari.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#d9a49c">
-<link rel="preload" as="image" href="assets/silk.webp">
-<link rel="preload" as="image" href="assets/names.webp">
+<meta name="theme-color" content="#7a1f33">
+<link rel="preload" as="image" href="assets/cloth.webp">
+<link rel="preload" as="image" href="assets/env-front.webp?v=5">
+<link rel="preload" as="image" href="assets/flap-out.webp">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div class="room" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="h" viewBox="0 0 48 56"><path d="M17 33V8.5a4.5 4.5 0 0 1 9 0V24c1-3.4 7.4-3 8 .8 1.6-2.7 7.5-2 7.5 1.8V38c0 9-5.5 15-14 15-7 0-10.5-3-13.5-8.500L6.600 33.400c-1.300-2.600 2.200-5.400 4.600-3.200z" fill="#fffaf0" stroke="#7a1f33" stroke-width="2.200" stroke-linejoin="round"/><path d="M26 24v7M34 25v6.500" stroke="#7a1f33" stroke-width="1.800" stroke-linecap="round"/></symbol></svg>
 <div class="stage" id="stage">
   <div class="bgs" aria-hidden="true">
     <div class="bg" data-for="blessing" style="background-image:url(assets/arch.webp)"><i class="veil arch-veil"></i></div>
     <div class="bg paper" data-for="families"></div>
+    <div class="bg" data-for="photo" style="background-image:url(assets/sarson.webp)"><i class="veil photo-veil"></i></div>
     <div class="bg" data-for="haldi" style="background-image:url(assets/haldi.webp)"><i class="veil haldi-veil"></i></div>
     <div class="bg" data-for="jaggo" style="background-image:url(assets/jaggo.webp)"><i class="veil jaggo-veil"></i></div>
     <div class="bg" data-for="wedding" style="background-image:url(assets/gurdwara.webp)"><i class="veil wed-veil"></i></div>
-    <div class="bg plum" data-for="album"></div>
     <div class="bg paper two" data-for="rsvp"></div>
-    <div class="bg" data-for="finale" style="background-image:url(assets/night.webp)"><i class="veil night-veil"></i></div>
+    <div class="bg" data-for="finale" style="background-image:url(assets/night.webp?v=5)"><i class="veil night-veil"></i></div>
   </div>
   <canvas id="air" aria-hidden="true"></canvas><canvas id="fore" aria-hidden="true"></canvas>
 
@@ -49,7 +51,7 @@
     </section>
 
     <section id="families" class="s" aria-label="Invitation from the family">
-      <img class="roses top" src="assets/roses.webp" alt="">
+      <i class="band t"></i><i class="band b"></i>
       <div class="col fam">
         <p class="sm">With the blessings of our grandparents<br>Late Sdn. Parkash Kaur<br>&amp; Late Sdr. Darshan Singh Lamba</p>
         <p class="host">Sdn. Baljinder Kaur<br>&amp; Sdr. Amarjit Singh Lamba</p>
@@ -60,57 +62,63 @@
       <img class="roses" src="assets/roses.webp" alt="">
     </section>
 
+    <section id="photo" class="s" aria-label="Their photo and the date">
+      <div class="col ph-h"><h2 id="pht">A surprise for you</h2><p class="date" id="phs">Rub the gold with your finger</p></div>
+      <div class="frame" id="frame">
+        <i class="band t"></i><i class="band b"></i>
+        <div class="inner">
+          <div class="pic"><img src="assets/portrait.jpg" alt="Divpreet and Shannon smiling together"><img class="two" src="assets/walk.jpg" alt=""></div>
+          <p class="names one">Divpreet <small>weds</small> Shannon</p><p class="when">Sunday, 7 March 2027</p>
+        </div>
+        <canvas id="foil" role="button" tabindex="0" aria-label="Scratch the gold foil to see their photo and the date"></canvas>
+        <i class="hand rub" aria-hidden="true"><svg><use href="#h"/></svg></i>
+      </div>
+    </section>
+
     <section id="haldi" class="s" aria-label="Haldi and Mehendi">
       <div class="col ev">
+        <p class="gur gs" lang="pa">ਹਲਦੀ ਤੇ ਮਹਿੰਦੀ</p>
         <h2>Haldi &amp; Mehendi</h2>
         <p class="date">Saturday, 6 March 2027</p>
         <dl><div><dt>11:00 am</dt><dd>Mehendi</dd></div><div><dt>1:00 pm</dt><dd>Lunch</dd></div><div><dt>3:00 pm</dt><dd>Haldi</dd></div></dl>
         <p class="venue"><b>Gulati Bhawan</b>Plot No. 1, Sector 33A, Chandigarh</p>
         <div class="row"><a class="btn" data-map="gulati">Directions</a><a class="btn line" data-cal="haldi">Add to calendar</a></div>
       </div>
-      <button class="scene" id="shower" aria-label="Shower the groom with marigold petals"><img src="assets/family.webp" alt="Family putting haldi on the groom's cheeks while mehendi is drawn on his hand"></button>
-      <p class="tip">Tap the groom to shower him in haldi</p>
+      <button class="scene" id="shower" aria-label="Shower Divpreet with haldi and marigolds"><img src="assets/family.webp?v=5" alt="Family putting haldi on Divpreet's cheeks while mehendi is drawn on his hand"><i class="hand tap" aria-hidden="true"><svg><use href="#h"/></svg></i></button>
+      <p class="tip">Tap Divpreet to shower haldi</p>
     </section>
 
     <section id="jaggo" class="s dark" aria-label="Jaggo night">
       <div class="col ev">
+        <p class="gur gs" lang="pa">ਜਾਗੋ</p>
         <h2 class="big">Jaggo</h2>
         <p class="date">Saturday evening, 6 March 2027</p>
         <dl><div><dt>5:00 pm</dt><dd>Light music</dd></div><div><dt>7:30 pm</dt><dd>Jaggo</dd></div><div><dt>8:30 pm</dt><dd>Dinner</dd></div></dl>
         <p class="venue"><b>Gulati Bhawan</b>Plot No. 1, Sector 33A, Chandigarh</p>
         <div class="row"><a class="btn gold" data-map="gulati">Directions</a><a class="btn line" data-cal="jaggo">Add to calendar</a></div>
       </div>
-      <button class="scene march" id="march" aria-label="Make the Jaggo procession dance"><i class="pool"></i><span><img src="assets/dance.webp" alt="A Jaggo procession with a dhol, clapping and a lit pot carried on the head"><i class="flame"></i></span></button>
-      <p class="tip">Tap to make them dance</p>
+      <button class="scene march" id="march" aria-label="Make the Jaggo procession dance"><i class="pool"></i><span><img src="assets/dance.webp" alt="A Jaggo procession with a dhol, clapping and a lit pot carried on the head"><i class="flame"></i></span><i class="hand tap" aria-hidden="true"><svg><use href="#h"/></svg></i></button>
+      <p class="tip">Tap the dancers to make them dance</p>
     </section>
 
     <section id="wedding" class="s" aria-label="Wedding day">
       <div class="col ev">
+        <p class="gur gs" lang="pa">ਆਨੰਦ ਕਾਰਜ</p>
         <h2>The Wedding</h2>
         <p class="date">Sunday, 7 March 2027</p>
         <dl><div><dt>8:00 am</dt><dd>Sehra Bandi<small>Gulati Bhawan</small></dd></div><div><dt>10:00 am</dt><dd>Departure of Barat</dd></div><div><dt>11:00 am</dt><dd>Anand Karaj</dd></div></dl>
         <p class="venue"><b>Gurudwara Sahib Bagh Shaheedan</b>Sector 44A, Chandigarh (Burail)</p>
         <div class="row"><a class="btn" data-map="gurdwara">Directions</a><a class="btn line" data-cal="wedding">Add to calendar</a></div>
       </div>
-      <img class="carriage" src="assets/carriage.webp" alt="">
+      <div class="ride" id="ride"><div class="car" id="car"><img src="assets/carriage.webp?v=5" alt="Divpreet and Shannon riding in a flower-covered chariot" draggable="false"><img class="w w0" src="assets/wheel0.webp" alt="" draggable="false"><img class="w w1" src="assets/wheel1.webp" alt="" draggable="false"></div></div>
+      <div class="slide" id="slide"><span aria-hidden="true">Slide them to the Gurudwara</span><input type="range" id="drive" min="0" max="1000" value="0" aria-label="Slide the chariot to the Gurudwara"><i class="hand pull" aria-hidden="true"><svg><use href="#h"/></svg></i></div>
       <div class="count" id="count" role="timer" aria-label="Time until the wedding"></div>
     </section>
 
-    <section id="album" class="s dark" aria-label="Photos">
-      <div class="col alb"><h2>The two of us</h2></div>
-      <div class="book" id="book">
-        <figure class="leaf"><div class="ph end"><p class="names">Divpreet<small>weds</small>Shannon</p><p>7 March 2027</p></div></figure>
-        <figure class="leaf"><div class="ph"><img src="assets/walk.jpg" alt="Divpreet and Shannon walking hand in hand at sunset"></div><figcaption>Hand in hand</figcaption></figure>
-        <figure class="leaf"><div class="ph"><img src="assets/portrait.jpg" alt="Divpreet and Shannon smiling together"></div><figcaption>Together</figcaption></figure>
-      </div>
-      <div class="turn"><button id="prev" aria-label="Previous photo">&#8249;</button><span id="pg">1 of 3</span><button id="next" aria-label="Next photo">&#8250;</button></div>
-      <img class="roses" src="assets/roses.webp" alt="">
-    </section>
-
     <section id="rsvp" class="s" aria-label="RSVP">
-      <img class="roses top" src="assets/roses.webp" alt="">
+      <i class="band t"></i>
       <div class="env" id="env">
-        <img class="back" src="assets/env-back.webp" alt="">
+        <img class="back" src="assets/env-open.webp" alt="">
         <form class="card" id="form" autocomplete="on">
           <h2>Will you join us?</h2>
           <label for="who">Your name</label>
@@ -123,7 +131,7 @@
           <a class="btn send" id="send" target="_blank" rel="noopener">Reply on WhatsApp</a>
           <p class="note" id="note" aria-live="polite">Opens WhatsApp with your reply written for you.</p>
         </form>
-        <img class="front" src="assets/env-front.webp" alt="">
+        <img class="front" src="assets/env-front.webp?v=5" alt="">
       </div>
     </section>
 
@@ -131,27 +139,32 @@
       <div class="col fin">
         <img class="gold-names" src="assets/names.webp" alt="Divpreet weds Shannon">
         <p class="date">Sunday, 7 March 2027</p>
-        <button class="btn gold" id="sky">Light up the sky</button>
+        <button class="btn gold" id="sky">Tap to light up the sky<i class="hand tap" aria-hidden="true"><svg><use href="#h"/></svg></i></button>
         <div class="after" id="after"><p>We can't wait to celebrate with you.</p><p class="sm">With best compliments from all relatives and friends<br>RSVP: Dadke &amp; Nanke</p><div class="row"><button class="btn gold" id="again">More fireworks</button><button class="btn line" id="replay">Open it again</button></div></div>
       </div>
     </section>
   </main>
 
-  <nav class="menu" id="menu" hidden aria-label="Sections"><a href="#blessing">Blessing</a><a href="#families">Invitation</a><a href="#haldi">Haldi &amp; Mehendi</a><a href="#jaggo">Jaggo</a><a href="#wedding">The Wedding</a><a href="#album">Photos</a><a href="#rsvp">RSVP</a></nav>
+  <nav class="menu" id="menu" hidden aria-label="Sections"><a href="#blessing">Blessing</a><a href="#families">Invitation</a><a href="#photo">The two of us</a><a href="#haldi">Haldi &amp; Mehendi</a><a href="#jaggo">Jaggo</a><a href="#wedding">The Wedding</a><a href="#rsvp">RSVP</a></nav>
   <button class="round" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
   <button class="round" id="snd" aria-label="Turn music off" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6l9-2v11.5"/><circle cx="6.8" cy="17.5" r="2.3"/><circle cx="15.8" cy="15.5" r="2.3"/><path class="x" d="M4 4l16 16"/></svg></button>
-  <button class="down" id="down" aria-label="Next section"><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M2 2l10 8L22 2"/></svg></button>
+  <button class="down" id="down" aria-label="Next section"><span id="dn">Swipe up</span><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M2 2l10 8L22 2"/></svg></button>
 
   <div class="cover" id="cover">
     <div class="face">
-      <img class="silk" src="assets/silk.webp" alt="">
-      <img class="cn" src="assets/names.webp" alt="Divpreet weds Shannon">
-      <p class="cd">Sunday, 7 March 2027</p>
-      <div class="bow"><img class="l" src="assets/bow-l.webp" alt=""><img class="r" src="assets/bow-r.webp" alt=""><button id="tassel" aria-label="Open the invitation"><img src="assets/brooch.webp" alt="" draggable="false"></button></div>
-      <p class="hint">Pull the tassel<br>to open</p>
+      <img class="silk" src="assets/cloth.webp" alt="">
+      <p class="inv">You are invited</p>
+      <div class="mail">
+        <img class="mb" src="assets/env-back.webp" alt="">
+        <div class="pocket"><div class="letter"><img src="assets/names.webp" alt="Divpreet weds Shannon"><p>Sunday, 7 March 2027</p></div></div>
+        <img class="mf" src="assets/env-front.webp?v=5" alt="">
+        <div class="flap"><img class="fo" src="assets/flap-out.webp" alt=""><img class="fi" src="assets/flap-in.webp" alt=""></div>
+        <button id="seal" aria-label="Open the invitation"><img src="assets/seal-l.webp" alt=""><img src="assets/seal-r.webp" alt=""><i class="hand tap" aria-hidden="true"><svg><use href="#h"/></svg></i></button>
+      </div>
+      <p class="hint">Tap the seal to open</p>
     </div>
   </div>
 </div>
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
