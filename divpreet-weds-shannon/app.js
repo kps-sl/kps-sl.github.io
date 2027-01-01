@@ -6,7 +6,7 @@ $$('.col').forEach(c => [...c.children].forEach((e, i) => e.style.setProperty('-
 /* ---- links ---- */
 const MAP = {gulati: 'Gulati Bhawan, Plot No. 1, Sector 33A, Chandigarh 160020', gurdwara: 'Gurudwara Sahib Bagh Shaheedan, Sector 44A, Chandigarh'};
 const cal = (t, a, b, where, d) => 'https://calendar.google.com/calendar/render?action=TEMPLATE&' + new URLSearchParams({text: t, dates: a + '/' + b, ctz: 'Asia/Kolkata', location: where, details: d});
-const N = 'Divpreet weds Shannon', CAL = {
+const N = 'Divpreet Singh weds Shannon', CAL = {
   haldi: cal(N + ': Haldi & Mehendi', '20270306T110000', '20270306T170000', MAP.gulati, 'Mehendi 11:00 am, Lunch 1:00 pm, Haldi 3:00 pm'),
   jaggo: cal(N + ': Jaggo', '20270306T170000', '20270306T230000', MAP.gulati, 'Light music 5:00 pm, Jaggo 7:30 pm, Dinner 8:30 pm'),
   wedding: cal(N, '20270307T080000', '20270307T150000', MAP.gurdwara, 'Sehra Bandi 8:00 am at Gulati Bhawan, Sector 33A. Departure of Barat 10:00 am. Anand Karaj 11:00 am at Gurudwara Sahib Bagh Shaheedan, Sector 44A')};
